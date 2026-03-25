@@ -1,0 +1,73 @@
+.container {
+  display: grid;
+  grid-template-columns: 50px 50px 50px 50px;
+  grid-template-rows: auto;
+  grid-template-areas:
+    "header header header header"
+    "main main . aside"
+    "footer footer footer footer";
+  gap: 10px;
+  grid-auto-flow: row;
+}
+
+.caja {
+  align-content: center;
+  text-align: center;
+  font-family: arial;
+  font-size: 2rem;
+  border-radius: 50px;
+}
+
+.item1 {
+  background-color: rgb(173, 230, 187);
+}
+
+.item2 {
+  background-color: rgb(230, 123, 234);
+}
+
+.item3 {
+  background-color: rgb(98, 74, 19);
+}
+
+.item4 {
+  background-color: rgb(173, 50, 50);
+}
+
+.item5 {
+  background-color: rgb(200, 50, 100);
+}
+
+.header{
+    grid-area: header;
+    background-color: aquamarine;
+}
+
+.aside{
+    grid-area: aside;
+    background-color: blueviolet;
+}
+
+.main{
+    grid-area: main;
+    background-color: burlywood;
+}
+
+.footer{
+    grid-area: footer;
+    background-color: chocolate;
+}
+
+.container1{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 10px;
+    background-color: beige;
+}
+
+.container2{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    background-color: blue;
+}
